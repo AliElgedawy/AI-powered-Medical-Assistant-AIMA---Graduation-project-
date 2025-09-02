@@ -1,4 +1,4 @@
-# AI-powered-Medical-Assistant-AIMA---Graduation-project-
+# Full Stack Developer, machine learing ,Docker and Kubernetes.-
 
 
 
