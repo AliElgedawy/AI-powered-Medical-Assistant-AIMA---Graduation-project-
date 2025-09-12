@@ -1,13 +1,25 @@
-# Full Stack Developer, machine learing ,Docker and Kubernetes.-
+# Medical AI Deployment Platform
 
+A full-stack system that integrates **Machine Learning**, **Deep Learning**, and **Cloud-Native Technologies** to streamline medical AI model deployment and management.
 
+## 🚀 Key Features
+- **AI in Healthcare** – Developed ML/DL models to predict the presence of certain diseases.  
+- **Containerized Deployment** – Used **Docker** to package models and **Kubernetes** to orchestrate them for scalable deployment.  
+- **Automated Model Management** – The system automatically deletes outdated models and replaces them with the highest-accuracy models, without developer intervention.  
+- **Role-Based Access Control** – Separate permissions for **admins** and **users** to ensure secure operations.  
+- **Frontend & Backend Development** – Built a complete stack with:
+  - **Backend**: Python, .NET, Entity Framework, SQL Server  
+  - **Frontend**: HTML, CSS  
+  - **Containerization & Orchestration**: Docker & Kubernetes  
 
- Adapting machine learning and deep learning into the medical field by building some models that predict the presence of some diseases.
+## ⚡ Workflow
+1. Models are trained and stored on DockerHub.  
+2. Kubernetes automatically pulls and deploys the latest model.  
+3. The system updates both **User** and **Admin** dashboards seamlessly.  
+4. The model with the best accuracy is always prioritized.  
 
- Using Docker and Kubernetes to pull the project from dockerhub and show it on the user page and the admin page automatically.
-
- Without the intervention of the developer, the model can be deleted and the model with the highest accuracy can be downloaded.
-
- Each user and admin have different permissions.
-
- Developed Both the Front and Back end using python,docker ,kuberents,. Net,,html,css,sqlserver,entity framework,Database.
+## 🛠️ Tech Stack
+- **Machine Learning / Deep Learning**: Python  
+- **Backend**: .NET, Entity Framework, SQL Server  
+- **Frontend**: HTML, CSS  
+- **DevOps**: Docker, Kubernetes  
